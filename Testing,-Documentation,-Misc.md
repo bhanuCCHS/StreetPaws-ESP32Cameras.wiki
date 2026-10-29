@@ -4,7 +4,8 @@
 
 
 
-Erro Solutions: 
+**Erro Solutions: **
+
 E (40) camera: Detected camera not supported.
 E (40) camera: Camera probe failed with error 0x106(ESP_ERR_NOT_SUPPORTED)
 Camera init failed with error 0x106
