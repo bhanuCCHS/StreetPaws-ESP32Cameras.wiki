@@ -19,8 +19,5 @@ Camera init failed with error 0x106
 
 - https://forum.arduino.cc/t/esp32-cam-not-supported/1432893
 
-
-While setting up on Mac and Windows encountered an issue in which it was taking a long time (several minutes) to connect to wifi and show the IP address. 
-Since my mini pc is in a room with very bad wifi signal moving the esp32 cam to a room with better signal 
-
-
+* While setting up on Mac and Windows encountered an issue in which it was taking a long time (several minutes) to connect to wifi and show the IP address. And when I did finally was able to connect I wasn't able to connect to the web server from the ip address it did give me. 
+Since my mini pc is in a room with very bad wifi signal moving the esp32 cam to a room with better signal did the trick to
