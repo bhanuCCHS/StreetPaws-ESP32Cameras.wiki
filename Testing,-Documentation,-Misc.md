@@ -2,6 +2,8 @@
 
 * Arduino-ESP32 support: https://espressif.github.io/arduino-esp32/package_esp32_index.json
 
+* Installation Video: https://www.youtube.com/watch?v=RCtVxZnjPmY 
+
 
 
 **Error Solutions:**
@@ -12,3 +14,4 @@ Camera init failed with error 0x106
 (Encountered while setting up on Mac)
 
 - https://forum.arduino.cc/t/esp32-cam-not-supported/1432893
+
