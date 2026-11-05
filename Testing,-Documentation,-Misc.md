@@ -5,6 +5,7 @@
 * Installation Videos: 
 https://www.youtube.com/watch?v=RCtVxZnjPmY 
 https://www.youtube.com/watch?v=hSr557hppwY&t=3s
+(Connect to board _AI-Thinker ESP32-Cam before connecting to CameraWebServer through examples)
 
 
 
