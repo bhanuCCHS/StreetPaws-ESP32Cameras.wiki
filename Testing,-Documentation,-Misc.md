@@ -27,3 +27,7 @@ While setting up on Mac and Windows encountered an issue in which it was taking 
 - Make sure the wifi connection broadcasts a 2.4 GHz (a dual 5ghz and 2.4 ghz network works too since that's what I'm connected to)
 - Make sure you select the right camera module in your projects: #define CAMERA_MODEL_AI_THINKER (comment all the other)
 - Check your router's wireless settings and disable AP or client isolation (my at&t router doesn't have this setting so wasn't a problem)
+
+
+**Testing:**
+* Haven't checked out any of the other settings yet and only checked a couple resolutions so far; the default and 1280x720. The quality was decent but definitely needs a solid wifi connection to work properly since the live feed was pretty slow on the default resolution (and resolution a bit blurry/distorted at times) and even worse on the hd. But that could be my connection was still a bit slow in that room or another issue I haven't tested/ figured out yet)
