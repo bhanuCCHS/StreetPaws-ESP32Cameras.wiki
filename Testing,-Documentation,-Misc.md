@@ -2,7 +2,9 @@
 
 * Arduino-ESP32 support: https://espressif.github.io/arduino-esp32/package_esp32_index.json
 
-* Installation VideoS: https://www.youtube.com/watch?v=RCtVxZnjPmY https://www.youtube.com/watch?v=hSr557hppwY&t=3s
+* Installation Videos: 
+https://www.youtube.com/watch?v=RCtVxZnjPmY 
+https://www.youtube.com/watch?v=hSr557hppwY&t=3s
 
 
 
