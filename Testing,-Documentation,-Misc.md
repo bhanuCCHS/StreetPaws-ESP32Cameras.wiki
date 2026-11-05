@@ -19,3 +19,5 @@ Camera init failed with error 0x106
 
 - https://forum.arduino.cc/t/esp32-cam-not-supported/1432893
 
+
+
