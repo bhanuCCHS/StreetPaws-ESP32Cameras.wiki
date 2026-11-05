@@ -10,14 +10,17 @@ https://www.youtube.com/watch?v=hSr557hppwY&t=3s
 
 
 
-**Error Solutions:**
+**Error Problems & Solutions:**
 
 E (40) camera: Detected camera not supported.
 E (40) camera: Camera probe failed with error 0x106(ESP_ERR_NOT_SUPPORTED)
 Camera init failed with error 0x106 
-(Encountered while setting up on Mac)
+(Encountered while setting up on Mac Mini)
 
 - https://forum.arduino.cc/t/esp32-cam-not-supported/1432893
 
+
+While setting up on Mac and Windows encountered an issue in which it was taking a long time (several minutes) to connect to wifi and show the IP address. 
+Since my mini pc is in a room with very bad wifi signal moving the esp32 cam to a room with better signal 
 
 
