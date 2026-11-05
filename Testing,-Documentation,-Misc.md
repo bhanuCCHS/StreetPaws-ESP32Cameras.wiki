@@ -20,6 +20,7 @@ Camera init failed with error 0x106
 - https://forum.arduino.cc/t/esp32-cam-not-supported/1432893
 
 Fix for slow wifi connectivity and being able to connect to the web server: 
+
 While setting up on Mac and Windows encountered an issue in which it was taking a long time (several minutes) to connect to wifi and show the IP address. And when I finally was able to connect, I wasn't able to connect to the web server from the ip address it did give me. Since my mini pc is in a room with a very bad wifi signal moving the esp32 cam to a room with better signal did the trick to allow me to connect to the web server. Additionally troubleshooting steps that also might have worked/ would work if encountering this issue is to:
 
 - Power the board using a 5V wall adapter instead of relying solely on the PC USB connection to prevent brownouts.
